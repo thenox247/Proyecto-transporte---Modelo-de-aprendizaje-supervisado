@@ -1,0 +1,301 @@
+Origen,Destino,Distancia,Congestion,Hora,Clima,Tiempo_Viaje
+Universidad,Colegio,3,Baja,12,Lluvia,9
+Mercado,Parque Central,3,Alta,9,Lluvia,16
+Centro,Universidad,5,Baja,9,Nublado,11
+Terminal,Aeropuerto,8,Baja,6,Lluvia,21
+Centro,Biblioteca,4,Media,6,Soleado,12
+Estadio,Parque Central,2,Baja,19,Soleado,8
+Colegio,Barrio Norte,4,Media,12,Nublado,12
+Universidad,Colegio,3,Alta,15,Lluvia,15
+Biblioteca,Colegio,2,Alta,18,Soleado,13
+Terminal,Hospital,6,Media,19,Nublado,19
+Terminal,Centro,4,Baja,21,Soleado,8
+Mercado,Parque Central,3,Alta,14,Lluvia,16
+Mercado,Parque Central,3,Media,5,Nublado,10
+Biblioteca,Colegio,2,Alta,13,Lluvia,14
+Estadio,Universidad,4,Media,9,Lluvia,14
+Universidad,Colegio,3,Baja,8,Soleado,7
+Parque Central,Barrio Sur,2,Media,20,Lluvia,12
+Parque Central,Barrio Sur,2,Alta,6,Nublado,14
+Centro,Biblioteca,4,Baja,5,Soleado,7
+Biblioteca,Colegio,2,Baja,5,Nublado,5
+Terminal,Hospital,6,Media,14,Soleado,15
+Centro,Estadio,3,Alta,21,Soleado,12
+Barrio Norte,Aeropuerto,5,Baja,14,Lluvia,14
+Estadio,Universidad,4,Baja,20,Soleado,7
+Centro,Universidad,5,Alta,22,Nublado,17
+Colegio,Barrio Norte,4,Alta,15,Lluvia,18
+Mercado,Parque Central,3,Alta,14,Nublado,13
+Mercado,Barrio Sur,5,Baja,13,Soleado,12
+Mercado,Parque Central,3,Baja,14,Lluvia,10
+Parque Central,Barrio Sur,2,Media,9,Lluvia,12
+Barrio Norte,Aeropuerto,5,Media,13,Lluvia,17
+Hospital,Barrio Norte,4,Baja,20,Soleado,8
+Universidad,Biblioteca,2,Media,16,Nublado,7
+Mercado,Parque Central,3,Alta,13,Nublado,13
+Colegio,Barrio Norte,4,Alta,18,Lluvia,21
+Mercado,Parque Central,3,Media,17,Nublado,13
+Colegio,Barrio Norte,4,Alta,5,Nublado,15
+Centro,Estadio,3,Baja,21,Soleado,6
+Centro,Mercado,2,Media,10,Nublado,8
+Biblioteca,Colegio,2,Alta,5,Lluvia,14
+Universidad,Biblioteca,2,Alta,21,Soleado,9
+Mercado,Parque Central,3,Media,8,Nublado,12
+Hospital,Estadio,2,Media,13,Nublado,8
+Centro,Mercado,2,Media,17,Lluvia,14
+Centro,Universidad,5,Media,16,Lluvia,17
+Hospital,Estadio,2,Media,21,Lluvia,11
+Terminal,Aeropuerto,8,Media,11,Lluvia,22
+Centro,Mercado,2,Baja,7,Soleado,6
+Biblioteca,Colegio,2,Baja,6,Soleado,6
+Hospital,Barrio Norte,4,Baja,14,Lluvia,12
+Parque Central,Barrio Sur,2,Alta,7,Soleado,13
+Terminal,Centro,4,Media,21,Nublado,12
+Centro,Biblioteca,4,Baja,13,Nublado,8
+Estadio,Parque Central,2,Media,7,Soleado,10
+Terminal,Barrio Sur,7,Baja,7,Lluvia,20
+Barrio Norte,Aeropuerto,5,Media,10,Soleado,13
+Terminal,Barrio Sur,7,Alta,19,Soleado,23
+Centro,Estadio,3,Baja,19,Lluvia,13
+Estadio,Universidad,4,Alta,16,Lluvia,17
+Universidad,Biblioteca,2,Baja,20,Soleado,3
+Centro,Estadio,3,Baja,14,Nublado,7
+Parque Central,Barrio Sur,2,Alta,21,Nublado,12
+Barrio Norte,Aeropuerto,5,Media,21,Nublado,14
+Hospital,Barrio Norte,4,Media,15,Soleado,11
+Centro,Mercado,2,Alta,17,Lluvia,17
+Mercado,Parque Central,3,Alta,6,Soleado,14
+Barrio Norte,Aeropuerto,5,Media,18,Nublado,17
+Centro,Universidad,5,Alta,11,Lluvia,20
+Estadio,Universidad,4,Media,10,Lluvia,14
+Hospital,Estadio,2,Baja,18,Lluvia,11
+Mercado,Parque Central,3,Baja,21,Nublado,7
+Hospital,Barrio Norte,4,Baja,16,Soleado,8
+Biblioteca,Colegio,2,Baja,18,Lluvia,11
+Estadio,Parque Central,2,Baja,12,Nublado,6
+Colegio,Barrio Norte,4,Alta,11,Nublado,15
+Universidad,Biblioteca,2,Media,15,Soleado,6
+Colegio,Barrio Norte,4,Baja,12,Nublado,9
+Centro,Biblioteca,4,Baja,11,Nublado,8
+Colegio,Barrio Norte,4,Baja,13,Nublado,9
+Terminal,Hospital,6,Alta,18,Lluvia,25
+Centro,Mercado,2,Baja,22,Soleado,4
+Hospital,Estadio,2,Media,19,Soleado,10
+Centro,Mercado,2,Media,14,Lluvia,11
+Colegio,Barrio Norte,4,Alta,13,Nublado,15
+Terminal,Barrio Sur,7,Alta,10,Lluvia,24
+Centro,Biblioteca,4,Media,20,Nublado,11
+Hospital,Barrio Norte,4,Baja,18,Nublado,12
+Terminal,Aeropuerto,8,Media,16,Soleado,18
+Colegio,Barrio Norte,4,Baja,20,Soleado,8
+Mercado,Barrio Sur,5,Alta,8,Nublado,21
+Parque Central,Barrio Sur,2,Baja,6,Lluvia,11
+Parque Central,Barrio Sur,2,Media,9,Soleado,8
+Biblioteca,Colegio,2,Alta,17,Nublado,14
+Universidad,Biblioteca,2,Alta,10,Soleado,9
+Estadio,Parque Central,2,Alta,22,Soleado,11
+Colegio,Barrio Norte,4,Media,11,Lluvia,15
+Estadio,Parque Central,2,Alta,22,Soleado,11
+Biblioteca,Colegio,2,Media,9,Nublado,8
+Biblioteca,Colegio,2,Media,14,Soleado,7
+Universidad,Colegio,3,Baja,9,Lluvia,9
+Centro,Biblioteca,4,Baja,7,Nublado,10
+Universidad,Biblioteca,2,Baja,6,Nublado,6
+Centro,Universidad,5,Alta,5,Lluvia,20
+Centro,Mercado,2,Alta,6,Soleado,12
+Parque Central,Barrio Sur,2,Baja,16,Nublado,6
+Mercado,Barrio Sur,5,Alta,19,Nublado,22
+Estadio,Universidad,4,Media,9,Soleado,10
+Terminal,Centro,4,Alta,8,Nublado,17
+Centro,Mercado,2,Alta,9,Lluvia,14
+Barrio Norte,Aeropuerto,5,Alta,19,Soleado,19
+Estadio,Universidad,4,Baja,14,Soleado,7
+Parque Central,Barrio Sur,2,Baja,14,Soleado,5
+Biblioteca,Colegio,2,Alta,5,Soleado,10
+Universidad,Colegio,3,Baja,13,Lluvia,9
+Centro,Biblioteca,4,Baja,18,Soleado,10
+Terminal,Aeropuerto,8,Media,11,Lluvia,22
+Mercado,Parque Central,3,Media,7,Soleado,11
+Terminal,Centro,4,Alta,5,Nublado,15
+Terminal,Centro,4,Media,9,Lluvia,15
+Mercado,Barrio Sur,5,Baja,20,Lluvia,16
+Estadio,Universidad,4,Media,8,Soleado,12
+Terminal,Barrio Sur,7,Alta,12,Soleado,20
+Universidad,Colegio,3,Baja,12,Lluvia,9
+Centro,Mercado,2,Alta,22,Soleado,10
+Estadio,Universidad,4,Baja,20,Soleado,7
+Parque Central,Barrio Sur,2,Media,12,Lluvia,12
+Universidad,Biblioteca,2,Baja,21,Nublado,4
+Barrio Norte,Aeropuerto,5,Baja,13,Soleado,10
+Estadio,Parque Central,2,Media,7,Soleado,10
+Mercado,Parque Central,3,Baja,21,Soleado,6
+Terminal,Aeropuerto,8,Baja,8,Nublado,18
+Centro,Universidad,5,Alta,15,Lluvia,20
+Mercado,Barrio Sur,5,Media,7,Nublado,18
+Mercado,Barrio Sur,5,Alta,17,Lluvia,25
+Barrio Norte,Aeropuerto,5,Baja,17,Lluvia,17
+Parque Central,Barrio Sur,2,Baja,11,Nublado,6
+Parque Central,Barrio Sur,2,Alta,18,Lluvia,18
+Universidad,Colegio,3,Alta,12,Soleado,11
+Terminal,Centro,4,Alta,10,Lluvia,18
+Parque Central,Barrio Sur,2,Alta,21,Soleado,11
+Mercado,Barrio Sur,5,Media,22,Lluvia,19
+Centro,Biblioteca,4,Baja,7,Nublado,10
+Estadio,Parque Central,2,Alta,8,Nublado,14
+Estadio,Parque Central,2,Baja,10,Lluvia,9
+Barrio Norte,Aeropuerto,5,Media,15,Lluvia,17
+Mercado,Parque Central,3,Media,16,Nublado,10
+Parque Central,Barrio Sur,2,Media,7,Soleado,10
+Biblioteca,Colegio,2,Baja,18,Nublado,8
+Universidad,Biblioteca,2,Alta,7,Soleado,11
+Hospital,Estadio,2,Media,15,Soleado,7
+Hospital,Barrio Norte,4,Media,17,Lluvia,18
+Centro,Mercado,2,Baja,16,Nublado,5
+Centro,Universidad,5,Media,19,Lluvia,20
+Centro,Biblioteca,4,Alta,21,Lluvia,17
+Hospital,Barrio Norte,4,Alta,6,Soleado,16
+Universidad,Biblioteca,2,Media,20,Lluvia,10
+Estadio,Parque Central,2,Media,20,Lluvia,12
+Estadio,Parque Central,2,Baja,19,Lluvia,12
+Terminal,Centro,4,Baja,18,Lluvia,15
+Terminal,Aeropuerto,8,Alta,5,Lluvia,25
+Universidad,Colegio,3,Baja,6,Soleado,7
+Centro,Universidad,5,Baja,18,Lluvia,17
+Terminal,Aeropuerto,8,Media,20,Lluvia,22
+Barrio Norte,Aeropuerto,5,Baja,19,Soleado,13
+Mercado,Parque Central,3,Baja,14,Nublado,7
+Hospital,Estadio,2,Alta,18,Soleado,13
+Universidad,Colegio,3,Media,8,Lluvia,14
+Universidad,Colegio,3,Alta,7,Nublado,14
+Terminal,Centro,4,Alta,6,Soleado,16
+Terminal,Aeropuerto,8,Baja,6,Nublado,18
+Biblioteca,Colegio,2,Alta,13,Nublado,11
+Universidad,Colegio,3,Baja,15,Lluvia,9
+Universidad,Colegio,3,Alta,9,Soleado,11
+Estadio,Parque Central,2,Alta,14,Soleado,11
+Colegio,Barrio Norte,4,Alta,5,Lluvia,18
+Terminal,Centro,4,Media,17,Nublado,15
+Terminal,Aeropuerto,8,Baja,14,Soleado,15
+Universidad,Biblioteca,2,Baja,13,Soleado,3
+Centro,Mercado,2,Alta,10,Soleado,10
+Centro,Biblioteca,4,Media,7,Lluvia,16
+Parque Central,Barrio Sur,2,Alta,15,Lluvia,15
+Parque Central,Barrio Sur,2,Media,9,Soleado,8
+Colegio,Barrio Norte,4,Alta,8,Soleado,16
+Terminal,Aeropuerto,8,Media,11,Lluvia,22
+Parque Central,Barrio Sur,2,Baja,8,Lluvia,11
+Centro,Estadio,3,Baja,21,Soleado,6
+Universidad,Biblioteca,2,Alta,15,Lluvia,13
+Universidad,Colegio,3,Baja,19,Nublado,9
+Centro,Mercado,2,Baja,16,Soleado,4
+Centro,Mercado,2,Media,7,Soleado,9
+Mercado,Parque Central,3,Alta,12,Lluvia,16
+Estadio,Universidad,4,Alta,19,Lluvia,20
+Hospital,Estadio,2,Baja,16,Lluvia,8
+Mercado,Barrio Sur,5,Alta,6,Lluvia,24
+Terminal,Centro,4,Alta,5,Soleado,14
+Centro,Estadio,3,Alta,9,Lluvia,16
+Centro,Biblioteca,4,Media,14,Soleado,10
+Parque Central,Barrio Sur,2,Alta,5,Lluvia,15
+Terminal,Aeropuerto,8,Baja,11,Lluvia,19
+Colegio,Barrio Norte,4,Baja,15,Soleado,8
+Centro,Universidad,5,Media,13,Lluvia,17
+Hospital,Estadio,2,Media,22,Nublado,8
+Terminal,Hospital,6,Baja,18,Nublado,16
+Hospital,Barrio Norte,4,Alta,9,Soleado,14
+Centro,Mercado,2,Baja,6,Nublado,7
+Centro,Universidad,5,Alta,17,Nublado,20
+Centro,Mercado,2,Alta,8,Nublado,13
+Hospital,Barrio Norte,4,Alta,11,Nublado,15
+Estadio,Universidad,4,Baja,9,Soleado,7
+Hospital,Estadio,2,Alta,20,Soleado,10
+Centro,Estadio,3,Alta,22,Nublado,13
+Centro,Biblioteca,4,Media,12,Soleado,10
+Terminal,Aeropuerto,8,Baja,20,Lluvia,19
+Parque Central,Barrio Sur,2,Baja,18,Soleado,8
+Terminal,Hospital,6,Alta,5,Soleado,18
+Universidad,Biblioteca,2,Baja,20,Lluvia,7
+Barrio Norte,Aeropuerto,5,Alta,9,Lluvia,20
+Terminal,Centro,4,Alta,9,Nublado,15
+Estadio,Parque Central,2,Media,22,Nublado,9
+Hospital,Estadio,2,Baja,20,Lluvia,8
+Universidad,Colegio,3,Alta,14,Soleado,11
+Centro,Mercado,2,Baja,5,Nublado,5
+Colegio,Barrio Norte,4,Baja,18,Lluvia,15
+Terminal,Aeropuerto,8,Baja,17,Nublado,19
+Terminal,Centro,4,Media,14,Nublado,12
+Terminal,Hospital,6,Media,11,Lluvia,19
+Hospital,Barrio Norte,4,Baja,11,Soleado,8
+Centro,Estadio,3,Media,12,Soleado,9
+Hospital,Barrio Norte,4,Alta,6,Lluvia,20
+Centro,Universidad,5,Baja,16,Soleado,10
+Mercado,Barrio Sur,5,Alta,12,Soleado,18
+Hospital,Barrio Norte,4,Media,20,Nublado,12
+Mercado,Parque Central,3,Baja,13,Nublado,7
+Biblioteca,Colegio,2,Media,14,Nublado,8
+Terminal,Barrio Sur,7,Baja,22,Lluvia,18
+Colegio,Barrio Norte,4,Media,13,Lluvia,15
+Colegio,Barrio Norte,4,Baja,8,Lluvia,14
+Centro,Universidad,5,Baja,19,Lluvia,17
+Hospital,Barrio Norte,4,Baja,11,Nublado,9
+Centro,Estadio,3,Baja,15,Soleado,6
+Mercado,Barrio Sur,5,Baja,11,Nublado,13
+Centro,Estadio,3,Alta,7,Lluvia,18
+Centro,Estadio,3,Media,7,Soleado,11
+Biblioteca,Colegio,2,Alta,17,Lluvia,17
+Terminal,Hospital,6,Media,8,Soleado,17
+Estadio,Parque Central,2,Baja,19,Nublado,9
+Centro,Mercado,2,Media,22,Nublado,8
+Centro,Universidad,5,Media,18,Soleado,16
+Colegio,Barrio Norte,4,Media,8,Soleado,13
+Centro,Biblioteca,4,Baja,18,Soleado,10
+Centro,Estadio,3,Baja,17,Lluvia,13
+Terminal,Centro,4,Media,17,Lluvia,18
+Mercado,Barrio Sur,5,Baja,14,Soleado,12
+Terminal,Centro,4,Media,10,Nublado,12
+Colegio,Barrio Norte,4,Media,5,Soleado,11
+Colegio,Barrio Norte,4,Alta,21,Nublado,15
+Centro,Biblioteca,4,Baja,19,Soleado,10
+Terminal,Barrio Sur,7,Baja,22,Nublado,15
+Mercado,Barrio Sur,5,Media,19,Nublado,19
+Hospital,Estadio,2,Media,8,Nublado,10
+Mercado,Parque Central,3,Baja,8,Lluvia,12
+Centro,Mercado,2,Media,14,Nublado,8
+Terminal,Barrio Sur,7,Alta,10,Lluvia,24
+Centro,Biblioteca,4,Baja,5,Soleado,7
+Centro,Mercado,2,Media,16,Lluvia,11
+Centro,Universidad,5,Alta,14,Nublado,17
+Biblioteca,Colegio,2,Alta,18,Soleado,13
+Terminal,Hospital,6,Media,21,Lluvia,19
+Parque Central,Barrio Sur,2,Media,14,Lluvia,12
+Terminal,Centro,4,Baja,11,Lluvia,12
+Terminal,Hospital,6,Alta,16,Lluvia,22
+Centro,Mercado,2,Media,14,Soleado,7
+Parque Central,Barrio Sur,2,Media,15,Lluvia,12
+Terminal,Aeropuerto,8,Alta,10,Lluvia,25
+Colegio,Barrio Norte,4,Baja,7,Nublado,11
+Estadio,Parque Central,2,Alta,8,Lluvia,17
+Mercado,Parque Central,3,Alta,6,Lluvia,18
+Colegio,Barrio Norte,4,Baja,6,Nublado,11
+Universidad,Colegio,3,Alta,19,Nublado,15
+Colegio,Barrio Norte,4,Media,22,Nublado,12
+Universidad,Colegio,3,Baja,18,Soleado,8
+Centro,Biblioteca,4,Alta,14,Soleado,13
+Centro,Biblioteca,4,Baja,18,Nublado,11
+Terminal,Barrio Sur,7,Alta,11,Soleado,20
+Barrio Norte,Aeropuerto,5,Media,15,Nublado,14
+Centro,Universidad,5,Alta,13,Soleado,16
+Terminal,Barrio Sur,7,Baja,13,Lluvia,18
+Universidad,Colegio,3,Media,13,Lluvia,12
+Terminal,Aeropuerto,8,Alta,9,Soleado,21
+Hospital,Estadio,2,Media,13,Soleado,7
+Parque Central,Barrio Sur,2,Media,6,Soleado,10
+Estadio,Universidad,4,Media,8,Lluvia,16
+Barrio Norte,Aeropuerto,5,Media,11,Nublado,14
+Centro,Mercado,2,Media,19,Soleado,10
+Parque Central,Barrio Sur,2,Media,10,Soleado,8
+Universidad,Biblioteca,2,Baja,16,Nublado,4
+Terminal,Aeropuerto,8,Alta,20,Nublado,22
+Biblioteca,Colegio,2,Media,15,Nublado,8
+Parque Central,Barrio Sur,2,Alta,11,Soleado,11
+Mercado,Parque Central,3,Baja,12,Soleado,6
